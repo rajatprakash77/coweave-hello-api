@@ -1,0 +1,29 @@
+{
+  "name": "coweave-hello-api",
+  "version": "1.0.0",
+  "description": "Hello World API for CoWeave tutorial",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "api",
+    "express",
+    "coweave",
+    "hello-world"
+  ],
+  "author": "rajatprakash77",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
